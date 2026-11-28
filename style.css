@@ -121,8 +121,8 @@
 /* Let desktop introductions use the available horizontal space. */
 @media (min-width: 960px) {
   .page { max-width: 1120px; }
-  .hero { grid-template-columns: max-content 200px; gap: 24px; justify-content: start; }
+  .hero { grid-template-columns: max-content 240px; gap: 48px; justify-content: start; }
   .hero > div:first-child { width: 100%; max-width: none; }
   .hero .tagline, .hero .bio { max-width: none; white-space: nowrap; }
-  .hero .portrait { width: 200px; height: 245px; justify-self: start; }
+  .hero .portrait { width: 240px; height: 285px; justify-self: start; }
 }
