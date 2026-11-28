@@ -57,17 +57,17 @@
     @media(max-width:560px){.page-intro{padding:35px 0 26px}.page-intro h1{font-size:36px;letter-spacing:-1px}.page-description{font-size:15px}nav{gap:16px}}
     .page{max-width:1000px;padding:0 48px}
     header{padding:28px 0 20px;border-bottom:1px solid var(--line)}
-    .hero{grid-template-columns:minmax(0,1fr) 300px;gap:48px;padding:60px 0 55px;align-items:center}
+    .hero{grid-template-columns:minmax(0,1fr) 220px;gap:36px;padding:65px 0 62px;align-items:center}
     .hero>div:first-child{min-width:0}
     .eyebrow{font-size:11px;letter-spacing:1.7px}
-    h1{font-size:76px;letter-spacing:-3px;line-height:1.1;margin:14px 0 20px}
-    .tagline{font-size:21px;line-height:1.5;letter-spacing:-.3px;max-width:360px}
-    .bio{font-size:15px;line-height:1.8;margin-top:17px;max-width:370px}
-    .graduation{font-size:13px;color:var(--muted);margin-top:8px}
-    .actions{gap:22px;margin-top:24px}
+    h1{font-size:76px;letter-spacing:-3px;line-height:1.1;margin:20px 0 28px}
+    .tagline{font-size:21px;line-height:1.7;letter-spacing:-.3px;max-width:none}
+    .bio{font-size:15px;line-height:1.95;margin-top:25px;max-width:none}
+    .graduation{font-size:13px;color:var(--muted);margin-top:12px}
+    .actions{gap:24px;margin-top:32px}
     .primary{padding:11px 19px;border-radius:7px}
-    .availability{max-width:370px;font-size:12px;line-height:1.7;margin-top:14px}
-    .portrait{width:300px;height:320px;justify-self:end;align-self:center}
+    .availability{max-width:none;font-size:12px;line-height:1.8;margin-top:19px}
+    .portrait{width:220px;height:260px;justify-self:end;align-self:center}
     .portrait img{left:0;bottom:0;width:100%;height:auto}
     .section-title{margin-bottom:12px}
     .section-title h2{font-size:13px;letter-spacing:1px}
@@ -90,8 +90,8 @@
     footer{padding:22px 0 28px;font-size:11px}
     @media(max-width:760px){
       .page{padding:0 28px}
-      .hero{grid-template-columns:minmax(0,1fr) 230px;gap:22px;padding:42px 0}
-      .portrait{width:230px;height:280px}
+      .hero{grid-template-columns:minmax(0,1fr) 190px;gap:26px;padding:48px 0}
+      .portrait{width:190px;height:225px}
       h1{font-size:62px;letter-spacing:-2px}
       .tagline{font-size:19px}
       .about,.connect{grid-template-columns:110px minmax(0,1fr);gap:18px}
@@ -103,10 +103,10 @@
       .page{padding:0 23px}
       header{padding:20px 0 16px}
       nav{gap:18px}
-      .hero{grid-template-columns:1fr;gap:5px;padding:35px 0}
+      .hero{grid-template-columns:1fr;gap:14px;padding:38px 0}
       h1{font-size:64px;margin-bottom:16px}
       .tagline{font-size:20px}
-      .portrait{width:min(250px,100%);height:245px;justify-self:center;margin:8px 0 0}
+      .portrait{width:min(210px,100%);height:225px;justify-self:center;margin:10px 0 0}
       .about,.connect{grid-template-columns:1fr;gap:16px;padding:28px 0}
       .about>.section-title,.about-copy,.skills,.connect>.section-title,.connect-grid,.contact-links{grid-column:1}
       .connect>.section-title{grid-row:auto}
