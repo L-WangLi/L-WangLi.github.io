@@ -108,3 +108,11 @@ document.getElementById('chat-form').addEventListener('submit', event => {
   input.value = '';
   input.focus({ preventScroll: true });
 });
+
+// Reveal the address in place without opening a mail application.
+document.querySelectorAll('[data-email]').forEach(button => {
+  button.addEventListener('click', () => {
+    button.textContent = button.dataset.email;
+    button.setAttribute('aria-label', 'Email address: ' + button.dataset.email);
+  });
+});

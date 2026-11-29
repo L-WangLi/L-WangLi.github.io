@@ -72,3 +72,9 @@
   .about-connect { margin-top: 24px; }
   .about-connect .about { padding-top: 28px; }
 }
+
+/* Email reveals its address inline; it does not navigate. */
+.email-reveal { appearance: none; background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 0; color: var(--accent); font-size: 14px; line-height: inherit; cursor: pointer; user-select: text; overflow-wrap: anywhere; }
+.hero-contacts .email-reveal { padding: 5px 0; }
+.email-reveal:hover { color: var(--ink); border-bottom-color: var(--muted); }
+@media (pointer: coarse) { .email-reveal { min-height: 44px; } .contact-links .email-reveal { padding: 8px 0; } }
