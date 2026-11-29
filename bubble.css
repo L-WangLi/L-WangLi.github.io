@@ -62,3 +62,13 @@
   .hero-contacts a { min-height: 44px; display: inline-flex; align-items: center; }
 }
 @media (prefers-reduced-motion: reduce) { .avatar-bubble { animation: none; } }
+
+/* Bring About closer to the introduction. */
+.hero { padding-bottom: 40px; }
+.about-connect { margin-top: 28px; }
+.about-connect .about { padding-top: 32px; }
+@media (max-width: 560px) {
+  .hero { padding-bottom: 28px; }
+  .about-connect { margin-top: 24px; }
+  .about-connect .about { padding-top: 28px; }
+}
