@@ -1,0 +1,64 @@
+/* Conversation attached to the existing hero portrait. */
+.avatar-cluster { position: relative; width: 240px; height: 285px; justify-self: start; align-self: center; }
+.avatar-trigger { display: block; padding: 0; border: 0; background: #fff; cursor: pointer; margin: 0; }
+.avatar-trigger:focus-visible { border-radius: 16px; }
+.avatar-hint { position: absolute; top: calc(100% + 10px); left: 50%; transform: translateX(-50%); white-space: nowrap; margin: 0; padding: 4px 10px; border: 0; border-bottom: 1px solid var(--line); background: none; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.avatar-hint[aria-expanded="true"] { visibility: hidden; }
+.avatar-bubble { position: absolute; left: calc(100% + 14px); top: 0; z-index: 5; display: flex; flex-direction: column; width: 290px; height: 300px; padding: 24px 20px 14px; border: 1px solid #e0e5ea; border-radius: 19px; background: #fff; box-shadow: 0 12px 36px rgb(35 48 64 / 7%); animation: bubble-appear 180ms ease-out; }
+.avatar-bubble::before { content: ""; position: absolute; left: -9px; top: 86px; width: 16px; height: 16px; border-left: 1px solid #e0e5ea; border-bottom: 1px solid #e0e5ea; background: #fff; transform: rotate(45deg); }
+.bubble-close { position: absolute; right: 3px; top: 2px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: transparent; color: #7c858e; font: 24px/1 sans-serif; }
+.bubble-close:hover { background: var(--soft); color: var(--ink); }
+.bubble-history { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding-right: 5px; }
+.bubble-message { margin: 0; font-size: 16px; line-height: 1.65; overflow-wrap: anywhere; }
+.bubble-message + .bubble-message { margin-top: 13px; }
+.avatar-bubble .assistant-message p { background: none; padding: 0; border: 0; border-radius: 0; }
+.avatar-bubble .user-message { margin-left: 0; text-align: left; font-size: 14px; color: var(--muted); }
+.avatar-bubble .user-message p { display: block; padding: 0 0 0 10px; border: 0; border-left: 2px solid var(--line); border-radius: 0; }
+.bubble-suggestions { display: flex; flex-shrink: 0; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; }
+.bubble-suggestions button { padding: 0 0 2px; background: none; border: 0; border-bottom: 1px solid #d8e0e8; color: var(--accent); font-size: 14px; line-height: 1.6; }
+.bubble-input { display: flex; flex-shrink: 0; align-items: center; gap: 8px; border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px; }
+.bubble-input input { width: 100%; min-width: 0; border: 0; padding: 5px 0; background: transparent; color: var(--ink); font-size: 16px; line-height: 1.5; }
+.bubble-input input::placeholder { color: #858b93; }
+.bubble-input button { flex-shrink: 0; border: 0; border-radius: 7px; background: var(--ink); color: #fff; padding: 7px 11px; font-size: 14px; line-height: 1.5; }
+.bubble-note { flex-shrink: 0; margin-top: 7px; font-size: 12px; line-height: 1.5; color: #7c858e; }
+.hero-contacts { gap: 26px; }
+.hero-contacts a { font-size: 14px; color: var(--accent); border-bottom: 1px solid var(--line); padding: 5px 0; }
+.hero-contacts a:hover { color: var(--ink); border-bottom-color: var(--muted); }
+.research-focus { margin-top: 10px; color: var(--accent); font-size: 14px; line-height: 1.7; }
+@keyframes bubble-appear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@media (min-width: 561px) and (max-width: 959px) {
+  .avatar-cluster { width: 190px; height: 225px; }
+}
+/* Narrow desktop/tablet: keep portrait in the right column and fit chat beside it. */
+@media (min-width: 561px) and (max-width: 1179px) {
+  .hero.chat-open { grid-template-columns: minmax(0, 1fr) minmax(0, 58%); gap: 20px; }
+  .hero.chat-open .tagline, .hero.chat-open .bio { white-space: normal; }
+  .hero.chat-open .avatar-cluster { display: flex; align-items: center; gap: 12px; width: 100%; height: 300px; }
+  .hero.chat-open .avatar-trigger { width: clamp(85px, 10vw, 140px); height: 190px; flex-shrink: 0; }
+  .hero.chat-open .avatar-bubble { position: relative; left: auto; top: auto; order: 2; flex: 1; min-width: 0; width: auto; padding: 25px 13px 12px; }
+  .hero.chat-open .avatar-trigger { order: 1; }
+  .hero.chat-open .bubble-suggestions { gap: 8px 12px; }
+  .hero.chat-open .bubble-input { gap: 5px; }
+  .hero.chat-open .bubble-input button { padding: 7px 8px; }
+}
+@media (max-width: 560px) {
+  .avatar-cluster { width: 210px; height: 225px; justify-self: center; }
+  .hero .avatar-trigger { width: 210px; height: 225px; margin: 0; }
+  .hero.chat-open .avatar-cluster { width: 100%; height: 320px; display: flex; align-items: center; gap: 12px; }
+  .hero.chat-open .avatar-trigger { order: 1; width: 100px; height: 160px; flex-shrink: 0; }
+  .hero.chat-open .avatar-bubble { order: 2; position: relative; left: auto; top: auto; flex: 1; min-width: 0; width: auto; height: 320px; padding: 25px 13px 12px; border-radius: 15px; }
+  .bubble-suggestions { gap: 8px 12px; }
+  .bubble-input { gap: 5px; margin-top: 12px; }
+  .bubble-input button { padding: 7px 8px; }
+}
+@media (min-width: 561px) and (max-width: 700px) {
+  .work summary .category { grid-column: 1; grid-row: auto; }
+  .work summary .work-title { grid-column: 2; grid-row: auto; }
+  .work summary .plus { grid-column: 3; grid-row: auto; }
+}
+@media (pointer: coarse) {
+  .bubble-close { width: 44px; height: 44px; top: 0; right: 0; }
+  .bubble-input button, .bubble-suggestions button, .avatar-hint { min-height: 44px; }
+  .hero-contacts a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+@media (prefers-reduced-motion: reduce) { .avatar-bubble { animation: none; } }
